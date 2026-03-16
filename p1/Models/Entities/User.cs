@@ -1,0 +1,15 @@
+﻿using System.Collections.ObjectModel;
+
+namespace project1MVC.Models.Entities;
+
+    public class User
+    {
+    public int UserId {  get; set; }
+    public string FullName { get; set; }
+    public string Email { get; set; }
+    public string Password { get; set; }
+
+    public Collection<Service> Services { get; set; }
+    public Collection<Transaction> Transactions{ get; set; }
+}
+
